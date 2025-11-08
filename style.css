@@ -1,0 +1,386 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+    list-style-type: none;
+}
+@media (max-width: 1023px){
+    .header{
+        padding: 20px;
+    }
+    .menu i{
+        font-size: 25px;
+        padding-bottom: 50px;
+    }
+    .logo h1{
+        display: block;
+    }
+    .a1 ul{
+        font-size: 0;
+        width: 0;
+        height: 0;
+        text-wrap-style: none;
+    }
+    .icons i{
+        font-size: 0;
+        width: 0;
+        height: 0;
+        border: none;
+        background-color: none;
+    }
+    .a2 p{
+        font-size: 15px;
+        padding: 20px 0;
+    }
+    .a2 li{
+        font-size: 0;
+    }
+    .a3{
+        padding: 20px 0 30vh 0;
+    }
+    .a4{
+        font-size: 0;
+    }
+    .a5{
+        padding: 40px 0;
+    } 
+    .a5 h1{
+        font-size: 30px;
+        padding-bottom: 10px;
+    }
+    .box1{
+        margin: 20px;
+    }
+    .box1 i{
+        font-size: 40px;
+    }
+    .box1 li{
+        font-size: 0;
+    }
+    .box1 button{
+        padding: 5px 10px;
+    }
+    .boxes1{
+        display: flex;
+    }
+    .boxes2{
+        display: flex;
+    }
+    .a8{
+        border-top: 2px solid rgb(199, 199, 199);
+        margin: 20px;
+        background-image: url(a3.jpg);
+        width: 60vh;
+        height: 55vh;
+        background-size: cover;
+    }
+    .a12 button{
+        font-size: 0;
+    }
+    .boxes4{
+        padding: 40px 20px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .fa-solid{
+        font-size: 0;
+    }
+    .icons1{
+        font-size: 15px;
+        color: white;
+    }
+    .footer-b{
+        background-color: rgb(26, 26, 36);
+        text-align: center;
+    }
+    .footer-b li{
+        padding: 10px 0;
+    }
+}
+@media (min-width: 1024px){
+.menu i{
+font-size: 0;
+}
+.logo h1{
+    display: flex;
+}
+.a1 ul{
+display: flex;
+gap: 20px;
+padding-top: 10px;
+}
+.a1 ul li{
+font-size: 15px;
+}
+.icons i{
+font-size: 15px;
+color: white;
+border: 1px solid white;
+border-radius: 50px;
+padding: 10px;
+}
+.fa-twitter{
+background-color: rgb(0, 120, 255);
+}
+.header{
+    padding: 20px 30vh;
+}
+.a1{
+    display: flex;
+    justify-content: space-between;
+}
+.a2{
+    padding-top: 15vh;
+}
+.a2 h1{
+    font-size: 50px;
+}
+.a2 p{
+    font-size: 15px;
+    padding: 30px 0;
+}
+.a2 li{
+    font-size: 15px;
+    padding: 3px 0;
+}
+.a3{
+    padding: 40px 0;
+}
+.a4{
+    text-align: center;
+    padding: 30px 0;
+    font-size: 40px;
+}
+.a5{
+    padding: 60px 0;
+}
+.a5 h1{
+    font-size: 40px;
+    padding-bottom: 10px;
+}
+.a6{
+    padding: 20px 20vh;
+    display: flex;
+}
+.box1{
+    margin: 0 25px;
+}
+.box1 li{
+    font-size: 15px;
+}
+.box1 i{
+    font-size: 60px;
+}
+.box1 button{
+    padding: 5px 20px;
+    margin-top: 20px;
+}
+.boxes1{
+    display: flex;
+}
+.boxes2{
+    display: flex;
+}
+.a8{
+    padding-top: 80px;
+    margin: 20px 30vh;
+    background-image: url(a2.jpg);
+    width: 150vh;
+    height: 55vh;
+    background-size: cover;
+}
+.texts{
+    padding: 20px 30vh;
+    display: flex;
+}
+.boxes3{
+    padding: 0 55vh 20px 30vh;
+    display: flex;
+    justify-content: space-between;
+}
+.a11{
+    display: flex;
+    justify-content: space-between;
+}
+.a12 button{
+    margin: 50px 0;
+    padding: 10px 40px;
+    background-color: rgb(0, 120, 255);
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.footer{
+    border-top: 5px solid rgb(26, 26, 36);
+    padding-top: 2px;
+}
+.footer-t{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px 30vh;
+}
+.footer-t i{
+    font-size: 20px;
+    padding: 10px 10px 0 0;
+}
+.boxes4{
+    display: flex;
+    gap: 20vh;
+}
+.icons1 i{
+font-size: 15px;
+color: white;
+border: 1px solid white;
+border-radius: 50px;
+padding: 10px;
+}
+.footer-b p{
+    color: rgb(43, 43, 47);
+}
+.footer-b h1{
+    color: rgb(43, 43, 47);
+}
+.footer-b i{
+    color: rgb(43, 43, 47);
+}
+.footer-b{
+    background-color: rgb(43, 43, 47);
+    text-align: center;
+}
+.footer-b li{
+    padding: 10px 0;
+}
+}
+.header{
+    background-image: url(a1.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+.logo{
+    text-align: center;
+}
+.logo h1{
+    font-size: 15px;
+}
+.logo i{
+    font-size: 30px;
+}
+p{
+    color: rgb(0, 120, 255);
+}
+.a2{
+    text-align: center;
+}
+.a3 button{
+    border: none;
+}
+.but1{
+    padding: 10px 30px;
+    margin: 0 10px;
+}
+.but2{
+    padding: 10px 49px;
+    margin: 0 10px;
+    background-color: rgb(0, 120, 255);
+    color: white;
+}
+.a3{
+    text-align: center;
+    justify-content: center;
+}
+.a5{
+    text-align: center;
+}
+.a5 li{
+    font-size: 15px;
+}
+.navbar p{
+    color: rgb(0, 120, 255);
+}
+.box1{
+    border: 1px solid rgb(0, 120, 255);
+    text-align: center;
+    padding: 20px;
+}
+.box1 p{
+    padding: 20px 0;
+}
+.box1 button{
+    background-color: rgb(0, 120, 255);
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.box1 i{
+    color: rgb(0, 120, 255);
+}
+.box1 li{
+    color: gray;
+}
+.a8 li{
+    color: gray;
+}
+.a8 p{
+    padding: 10px 0;
+}
+.a8 i{
+    padding: 0 5px;
+}
+.navbar-b{
+    background-color: rgb(238, 246, 255);
+}
+.a10{
+    padding: 20px 0;
+    text-align: center;
+    font-size: 70px;
+    color: rgb(0, 225, 255);
+}
+.text li{
+    color: gray;
+}
+.text{
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px 10px;
+    margin: 20px 0;
+    box-shadow: 0 5px 5px 1px gray;
+}
+.profile{
+    display: flex;
+}
+.box2{
+    padding: 10px 20px;
+}
+.box2 i{
+    font-size: 40px;
+    padding: 0 10px 0 0;
+    color: rgb(0, 120, 255);
+}
+.a12{
+    text-align: center;
+}
+.footer{
+    color: white;
+}
+.footer-t{
+    background-color: rgb(26, 26, 36);
+}
+.footer-t h1{
+    font-size: 15px;
+    padding-bottom: 20px;
+}
+.footer-t li{
+    font-size: 12px;
+    padding: 5px 0;
+}
+.footer-t b{
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+
+   
